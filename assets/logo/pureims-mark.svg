@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <defs>
+    <linearGradient id="pureims-grad" x1="20%" y1="90%" x2="80%" y2="10%">
+      <stop offset="0%" stop-color="#074799" />
+      <stop offset="50%" stop-color="#0088cc" />
+      <stop offset="100%" stop-color="#00d2ff" />
+    </linearGradient>
+  </defs>
+
+  <g fill="none" stroke="url(#pureims-grad)" stroke-linecap="butt" stroke-linejoin="miter">
+    
+    <path d="M 156 416 L 156 232 A 116 116 0 1 1 272 348 L 248 348" stroke-width="34" />
+    
+    
+    <path d="M 212 370 L 212 232 A 60 60 0 1 1 272 292 L 248 292" stroke-width="34" />
+  </g>
+</svg>

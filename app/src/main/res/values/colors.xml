@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Theme colors live in ui/theme (Compose/Color.kt). The template purples that
+     used to sit here were unused; this file intentionally defines nothing. -->
+<resources />

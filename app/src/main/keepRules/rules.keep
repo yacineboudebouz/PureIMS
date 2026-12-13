@@ -1,0 +1,18 @@
+# PureIMS R8 keep rules.
+#
+# The ADB broker is launched *by class name* over the shell
+# (`am instrument -w com.akatsa.pureims/com.akatsa.pureims.broker.BrokerInstrumentation`)
+# and the status reader is launched by class name via app_process
+# (`app_process /system/bin com.akatsa.pureims.telephony.ImsQueryTool`).
+# Renaming either class would break the privileged path, so keep them fully.
+
+-keep class com.akatsa.pureims.broker.BrokerInstrumentation { *; }
+-keep class com.akatsa.pureims.telephony.ImsQueryTool { *; }
+-keep class com.akatsa.pureims.PureImsApp { *; }
+
+# Reflection-driven telephony helpers are invoked by method name at runtime
+# (overrideConfig, resetIms, isImsRegistered, ...). Their names must survive
+# shrinking even though the *targets* live in the framework.
+-keepclasseswithmembers class com.akatsa.pureims.telephony.** {
+    public *;
+}

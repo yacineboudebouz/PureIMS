@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  Monochrome notification version of the PureIMS mark, converted from
+  assets/logo/pureims-mark.svg (512-unit source, group scale 24/512).
+  Notification small icons are tinted by the system, so this is a flat silhouette.
+-->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="24dp"
+    android:height="24dp"
+    android:viewportWidth="24"
+    android:viewportHeight="24">
+    <group
+        android:scaleX="0.046875"
+        android:scaleY="0.046875">
+        <path
+            android:pathData="M156,416 L156,232 A116,116 0 1,1 272,348 L248,348"
+            android:fillColor="#00000000"
+            android:strokeWidth="34"
+            android:strokeColor="#FFFFFF"
+            android:strokeLineCap="butt"
+            android:strokeLineJoin="miter" />
+        <path
+            android:pathData="M212,370 L212,232 A60,60 0 1,1 272,292 L248,292"
+            android:fillColor="#00000000"
+            android:strokeWidth="34"
+            android:strokeColor="#FFFFFF"
+            android:strokeLineCap="butt"
+            android:strokeLineJoin="miter" />
+    </group>
+</vector>
